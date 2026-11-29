@@ -30,7 +30,7 @@ Errors are almost twice as common when cholesterol was missing (18.6% vs 9.9%). 
 
 ## Files
 - `Heart_Disease_Prediction.ipynb`: full notebook with outputs
-- `AbdulManaf_ML_Project.pptx`: presentation slides
+
 
 ## How to run
 Open the notebook in Google Colab and choose Runtime > Run all. The dataset downloads automatically with `kagglehub`.
